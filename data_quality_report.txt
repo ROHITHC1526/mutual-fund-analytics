@@ -1,0 +1,17 @@
+DATA QUALITY REPORT
+
+Total Datasets Loaded: 10
+
+AMFI Validation:
+Total Fund Master Codes: 40
+Total NAV Codes: 40
+Missing Codes: 0
+
+Result:
+SUCCESS - All AMFI codes are present.
+
+Missing Values:
+04_monthly_sip_inflows.csv
+yoy_growth_pct = 12
+
+All other datasets contain no missing values.
