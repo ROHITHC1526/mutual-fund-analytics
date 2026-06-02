@@ -1,10 +1,9 @@
 import pandas as pd
 import os
 
-# Fund Master
 fund = pd.read_csv("data/raw/01_fund_master.csv")
 
-# NAV History
+
 nav = pd.read_csv("data/raw/02_nav_history.csv")
 
 nav["date"] = pd.to_datetime(nav["date"])
@@ -12,7 +11,7 @@ nav = nav.sort_values(["amfi_code","date"])
 nav = nav.drop_duplicates()
 nav = nav[nav["nav"] > 0]
 
-# Investor Transactions
+
 txn = pd.read_csv("data/raw/08_investor_transactions.csv")
 
 txn["transaction_type"] = txn["transaction_type"].str.title()
@@ -34,7 +33,6 @@ perf = perf[
     (perf["expense_ratio_pct"] <= 2.5)
 ]
 
-# Save cleaned files
 
 fund.to_csv(
     "data/processed/01_fund_master_clean.csv",
@@ -57,3 +55,36 @@ perf.to_csv(
 )
 
 print("Cleaning Completed")
+import shutil
+
+shutil.copy(
+    "data/raw/03_aum_by_fund_house.csv",
+    "data/processed/03_aum_by_fund_house_clean.csv"
+)
+
+shutil.copy(
+    "data/raw/04_monthly_sip_inflows.csv",
+    "data/processed/04_monthly_sip_inflows_clean.csv"
+)
+
+shutil.copy(
+    "data/raw/05_category_inflows.csv",
+    "data/processed/05_category_inflows_clean.csv"
+)
+
+shutil.copy(
+    "data/raw/06_industry_folio_count.csv",
+    "data/processed/06_industry_folio_count_clean.csv"
+)
+
+shutil.copy(
+    "data/raw/09_portfolio_holdings.csv",
+    "data/processed/09_portfolio_holdings_clean.csv"
+)
+
+shutil.copy(
+    "data/raw/10_benchmark_indices.csv",
+    "data/processed/10_benchmark_indices_clean.csv"
+)
+
+print("All 10 cleaned datasets created")
