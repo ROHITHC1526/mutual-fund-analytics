@@ -1,0 +1,33 @@
+DATA QUALITY REPORT
+
+Dataset Summary
+
+01_fund_master.csv
+Rows: 40
+Columns: 15
+Missing Values: 0
+
+02_nav_history.csv
+Rows: 46000
+Columns: 3
+Missing Values: 0
+
+03_aum_by_fund_house.csv
+Rows: 90
+Columns: 5
+Missing Values: 0
+
+04_monthly_sip_inflows.csv
+Rows: 48
+Columns: 6
+Missing Values:
+yoy_growth_pct = 12
+
+All other datasets:
+No missing values found.
+
+AMFI Validation:
+All AMFI codes in fund_master exist in nav_history.
+
+Status:
+PASS

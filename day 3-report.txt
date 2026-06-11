@@ -1,0 +1,13 @@
+Day 3 – Exploratory Data Analysis (EDA)
+
+Tasks Completed:
+
+1. Loaded cleaned mutual fund datasets.
+2. Performed exploratory data analysis.
+3. Created 15+ charts using Plotly, Matplotlib, and Seaborn.
+4. Analyzed NAV trends, AUM growth, SIP inflows, investor demographics, geographic distribution, sector allocation, and fund performance.
+5. Exported charts as PNG files.
+6. Documented key business insights in the notebook.
+7. Updated GitHub repository with EDA notebook and chart outputs.
+
+Status: Completed Successfully.
